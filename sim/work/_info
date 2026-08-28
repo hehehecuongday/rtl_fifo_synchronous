@@ -1,0 +1,68 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d//wsl.localhost/Ubuntu/home/cuong_beo_1210/fifo_project/sim
+T_opt
+!s110 1787917950
+VGb[^MPQF=UJV2<0P>?OMg0
+04 7 4 work fifo_tb fast 0
+=1-801316c0f03f-6a91767d-3ae-5044
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.7c;67
+R0
+vfifo
+Z2 DXx6 sv_std 3 std 0 22 d=_JfHTnXCN[H5FjiaJJc0
+Z3 !s110 1787918934
+!i10b 1
+!s100 JYVDOH1KZUjUVhdB6dMNn2
+IALRY<d1mclz5^<E7ZI<_R1
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+!s105 fifo_sv_unit
+S1
+R0
+w1787908459
+8../rtl/fifo.sv
+F../rtl/fifo.sv
+L0 1
+Z5 OL;L;10.7c;67
+r1
+!s85 0
+31
+Z6 !s108 1787918934.000000
+!s107 ../tb/fifo_tb.sv|../rtl/fifo.sv|
+Z7 !s90 -sv|-f|compile.f|
+!i113 0
+Z8 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vfifo_tb
+R2
+R3
+!i10b 1
+!s100 iY<dCI<miA;3NL4I4zzm31
+IWkOjUS0MLbd:Fb11johW[0
+R4
+!s105 fifo_tb_sv_unit
+S1
+R0
+w1787908548
+8../tb/fifo_tb.sv
+F../tb/fifo_tb.sv
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+Z9 !s107 ../tb/fifo_tb.sv|../rtl/fifo.sv|
+R7
+!i113 0
+R8
+R1

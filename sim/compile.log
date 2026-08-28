@@ -1,0 +1,10 @@
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+Start time: 19:08:54 on Aug 28,2026
+vlog -sv -f compile.f 
+-- Compiling module fifo
+-- Compiling module fifo_tb
+
+Top level modules:
+	fifo_tb
+End time: 19:08:54 on Aug 28,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
